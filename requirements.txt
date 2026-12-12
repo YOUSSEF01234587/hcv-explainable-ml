@@ -1,0 +1,13 @@
+# Versions recorded in the analysed run (Google Colab, Python 3.13)
+pandas==2.2.3
+numpy==2.4.6
+scikit-learn==1.6.1
+
+# Other libraries imported by the notebook (versions not pinned)
+imbalanced-learn
+ucimlrepo
+matplotlib
+seaborn
+joblib
+requests
+shap
