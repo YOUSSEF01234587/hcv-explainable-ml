@@ -1,0 +1,14 @@
+,dtype,missing_count,missing_percent,unique_count
+Age,int64,0,0.0,49
+Sex,object,0,0.0,2
+ALB,float64,1,0.163,189
+ALP,float64,18,2.927,414
+AST,float64,0,0.0,297
+BIL,float64,0,0.0,188
+CHE,float64,0,0.0,407
+CHOL,float64,10,1.626,313
+CREA,float64,0,0.0,117
+CGT,float64,0,0.0,358
+PROT,float64,1,0.163,198
+ALT,float64,1,0.163,341
+__TARGET__,object,0,0.0,5

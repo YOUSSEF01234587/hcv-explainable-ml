@@ -1,0 +1,10 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "scikit_learn": "1.6.1",
+  "seed": 42,
+  "run_timestamp_utc": "2026-12-11T14:09:03.429055+00:00",
+  "project_root": "/content/drive/MyDrive/HCV_Explainable_ML_Research"
+}

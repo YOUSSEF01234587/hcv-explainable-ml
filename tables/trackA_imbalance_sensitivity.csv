@@ -1,0 +1,3 @@
+experiment,macro_f1,balanced_accuracy,MCC
+Best standard pipeline,0.8016231278300244,0.825814536340852,0.8187422826095712
+Random oversampling inside training pipeline,0.7844361833952911,0.735,0.8364666662769942

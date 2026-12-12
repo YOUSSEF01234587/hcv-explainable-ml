@@ -1,0 +1,30 @@
+,dtype,missing_count,missing_percent,unique_count
+Age,int64,0,0.0,30
+Gender,int64,0,0.0,2
+BMI,int64,0,0.0,14
+Fever,int64,0,0.0,2
+Nausea/Vomting,int64,0,0.0,2
+Headache,int64,0,0.0,2
+Diarrhea,int64,0,0.0,2
+Fatigue & generalized bone ache,int64,0,0.0,2
+Jaundice,int64,0,0.0,2
+Epigastric pain,int64,0,0.0,2
+WBC,int64,0,0.0,1305
+RBC,float64,0,0.0,1384
+HGB,int64,0,0.0,6
+Plat,float64,0,0.0,1375
+AST 1,int64,0,0.0,90
+ALT 1,int64,0,0.0,90
+ALT4,float64,0,0.0,90
+ALT 12,int64,0,0.0,90
+ALT 24,int64,0,0.0,90
+ALT 36,int64,0,0.0,91
+ALT 48,int64,0,0.0,91
+ALT after 24 w,int64,0,0.0,25
+RNA Base,int64,0,0.0,1384
+RNA 4,int64,0,0.0,1384
+RNA 12,int64,0,0.0,1001
+RNA EOT,int64,0,0.0,1002
+RNA EF,int64,0,0.0,1004
+Baseline histological Grading,int64,0,0.0,14
+__TARGET__,int64,0,0.0,4

@@ -1,0 +1,5 @@
+{
+  "trackA_best_by_holdout_macro_f1": "SVM-RBF",
+  "trackB_best_by_holdout_macro_f1": "KNN",
+  "selection_warning": "Hold-out winner selection across multiple candidates is potentially optimistic."
+}

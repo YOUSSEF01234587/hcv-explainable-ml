@@ -1,0 +1,155 @@
+row_index,observed,predicted
+260,0=Blood Donor,0=Blood Donor
+525,0=Blood Donor,0=Blood Donor
+236,0=Blood Donor,0=Blood Donor
+445,0=Blood Donor,0=Blood Donor
+273,0=Blood Donor,0=Blood Donor
+20,0=Blood Donor,0=Blood Donor
+581,2=Fibrosis,2=Fibrosis
+454,0=Blood Donor,0=Blood Donor
+516,0=Blood Donor,0=Blood Donor
+190,0=Blood Donor,0=Blood Donor
+235,0=Blood Donor,0=Blood Donor
+52,0=Blood Donor,0=Blood Donor
+427,0=Blood Donor,0=Blood Donor
+603,3=Cirrhosis,3=Cirrhosis
+264,0=Blood Donor,0=Blood Donor
+230,0=Blood Donor,0=Blood Donor
+259,0=Blood Donor,0=Blood Donor
+326,0=Blood Donor,0=Blood Donor
+134,0=Blood Donor,0=Blood Donor
+359,0=Blood Donor,0=Blood Donor
+174,0=Blood Donor,0=Blood Donor
+300,0=Blood Donor,0=Blood Donor
+48,0=Blood Donor,0=Blood Donor
+530,0=Blood Donor,0=Blood Donor
+34,0=Blood Donor,0=Blood Donor
+50,0=Blood Donor,0=Blood Donor
+391,0=Blood Donor,0=Blood Donor
+493,0=Blood Donor,0=Blood Donor
+495,0=Blood Donor,0=Blood Donor
+474,0=Blood Donor,0=Blood Donor
+169,0=Blood Donor,0=Blood Donor
+598,3=Cirrhosis,3=Cirrhosis
+491,0=Blood Donor,0=Blood Donor
+309,0=Blood Donor,0=Blood Donor
+343,0=Blood Donor,0=Blood Donor
+513,0=Blood Donor,0=Blood Donor
+279,0=Blood Donor,0=Blood Donor
+419,0=Blood Donor,0=Blood Donor
+40,0=Blood Donor,0=Blood Donor
+243,0=Blood Donor,0=Blood Donor
+566,2=Fibrosis,2=Fibrosis
+328,0=Blood Donor,0=Blood Donor
+599,3=Cirrhosis,3=Cirrhosis
+385,0=Blood Donor,0=Blood Donor
+80,0=Blood Donor,0=Blood Donor
+497,0=Blood Donor,0=Blood Donor
+161,0=Blood Donor,0=Blood Donor
+475,0=Blood Donor,0=Blood Donor
+503,0=Blood Donor,0=Blood Donor
+187,0=Blood Donor,0=Blood Donor
+212,0=Blood Donor,0=Blood Donor
+550,1=Hepatitis,1=Hepatitis
+64,0=Blood Donor,0=Blood Donor
+162,0=Blood Donor,0=Blood Donor
+121,0=Blood Donor,3=Cirrhosis
+443,0=Blood Donor,0=Blood Donor
+306,0=Blood Donor,0=Blood Donor
+13,0=Blood Donor,0=Blood Donor
+436,0=Blood Donor,0=Blood Donor
+580,2=Fibrosis,2=Fibrosis
+295,0=Blood Donor,0=Blood Donor
+484,0=Blood Donor,0=Blood Donor
+99,0=Blood Donor,0=Blood Donor
+214,0=Blood Donor,0=Blood Donor
+88,0=Blood Donor,0=Blood Donor
+53,0=Blood Donor,0=Blood Donor
+191,0=Blood Donor,0=Blood Donor
+389,0=Blood Donor,0=Blood Donor
+313,0=Blood Donor,0=Blood Donor
+166,0=Blood Donor,0=Blood Donor
+102,0=Blood Donor,0=Blood Donor
+572,2=Fibrosis,2=Fibrosis
+477,0=Blood Donor,0=Blood Donor
+319,0=Blood Donor,3=Cirrhosis
+263,0=Blood Donor,0=Blood Donor
+58,0=Blood Donor,0=Blood Donor
+49,0=Blood Donor,0=Blood Donor
+1,0=Blood Donor,0=Blood Donor
+372,0=Blood Donor,0=Blood Donor
+156,0=Blood Donor,0=Blood Donor
+252,0=Blood Donor,0=Blood Donor
+27,0=Blood Donor,0=Blood Donor
+612,3=Cirrhosis,3=Cirrhosis
+560,1=Hepatitis,1=Hepatitis
+350,0=Blood Donor,0=Blood Donor
+303,0=Blood Donor,0=Blood Donor
+387,0=Blood Donor,0=Blood Donor
+470,0=Blood Donor,0=Blood Donor
+105,0=Blood Donor,0=Blood Donor
+522,0=Blood Donor,0=Blood Donor
+337,0=Blood Donor,0=Blood Donor
+160,0=Blood Donor,0=Blood Donor
+251,0=Blood Donor,0=Blood Donor
+435,0=Blood Donor,0=Blood Donor
+106,0=Blood Donor,0=Blood Donor
+71,0=Blood Donor,0=Blood Donor
+130,0=Blood Donor,0=Blood Donor
+205,0=Blood Donor,3=Cirrhosis
+552,1=Hepatitis,1=Hepatitis
+54,0=Blood Donor,0=Blood Donor
+527,0=Blood Donor,0=Blood Donor
+430,0=Blood Donor,0=Blood Donor
+128,0=Blood Donor,0=Blood Donor
+21,0=Blood Donor,0=Blood Donor
+135,0=Blood Donor,0=Blood Donor
+217,0=Blood Donor,0=Blood Donor
+363,0=Blood Donor,0=Blood Donor
+270,0=Blood Donor,0=Blood Donor
+379,0=Blood Donor,0=Blood Donor
+345,0=Blood Donor,0=Blood Donor
+288,0=Blood Donor,0=Blood Donor
+563,1=Hepatitis,2=Fibrosis
+344,0=Blood Donor,0=Blood Donor
+557,1=Hepatitis,2=Fibrosis
+62,0=Blood Donor,0=Blood Donor
+14,0=Blood Donor,0=Blood Donor
+339,0=Blood Donor,0=Blood Donor
+466,0=Blood Donor,0=Blood Donor
+201,0=Blood Donor,0=Blood Donor
+216,0=Blood Donor,3=Cirrhosis
+87,0=Blood Donor,0=Blood Donor
+494,0=Blood Donor,0=Blood Donor
+330,0=Blood Donor,0=Blood Donor
+413,0=Blood Donor,0=Blood Donor
+189,0=Blood Donor,0=Blood Donor
+409,0=Blood Donor,0=Blood Donor
+421,0=Blood Donor,0=Blood Donor
+43,0=Blood Donor,0=Blood Donor
+315,0=Blood Donor,3=Cirrhosis
+91,0=Blood Donor,0=Blood Donor
+604,3=Cirrhosis,3=Cirrhosis
+543,1=Hepatitis,1=Hepatitis
+610,3=Cirrhosis,3=Cirrhosis
+459,0=Blood Donor,0=Blood Donor
+401,0=Blood Donor,0=Blood Donor
+605,3=Cirrhosis,3=Cirrhosis
+308,0=Blood Donor,0=Blood Donor
+576,2=Fibrosis,2=Fibrosis
+241,0=Blood Donor,0=Blood Donor
+458,0=Blood Donor,0=Blood Donor
+378,0=Blood Donor,0=Blood Donor
+138,0=Blood Donor,0=Blood Donor
+511,0=Blood Donor,0=Blood Donor
+518,0=Blood Donor,0=Blood Donor
+600,3=Cirrhosis,3=Cirrhosis
+463,0=Blood Donor,0=Blood Donor
+524,0=Blood Donor,0=Blood Donor
+207,0=Blood Donor,0=Blood Donor
+276,0=Blood Donor,0=Blood Donor
+8,0=Blood Donor,0=Blood Donor
+269,0=Blood Donor,0=Blood Donor
+534,0s=suspect Blood Donor,0s=suspect Blood Donor
+366,0=Blood Donor,0=Blood Donor
+539,0s=suspect Blood Donor,3=Cirrhosis
